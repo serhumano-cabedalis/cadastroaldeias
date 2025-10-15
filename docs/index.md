@@ -1,0 +1,11 @@
+# Documentação (Mapa)
+
+- [Dicionário de Dados](data-dictionary.md)
+- [API – Admin](api/admin.md)
+- [API – Público](api/public.md)
+- [ERD (visão textual)](erd.md)
+- [Guia de exportações/relatórios](../runbooks/exports-jobs.md)
+- [Políticas de Segurança](../SECURITY.md)
+- [LGPD](../LGPD.md)
+- [Decisões (ADRs)](../decisions)
+- [RFCs](../rfcs)

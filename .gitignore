@@ -1,0 +1,13 @@
+﻿# Laravel/PHP comuns (se for usar neste repo)
+vendor/
+storage/*
+!storage/.gitkeep
+.env
+.env.*
+*.log
+*.tmp
+*.DS_Store
+Thumbs.db
+
+# Node/Yarn (se usar tooling para front)
+node_modules/
